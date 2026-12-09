@@ -23,12 +23,8 @@
 <script data-tchmi-target-attribute="data-tchmi-cnc-config" type="application/json">
 {}
 </script>
-<script data-tchmi-target-attribute="data-tchmi-tooling-config" type="application/json">
-{}
-</script>
-<script data-tchmi-target-attribute="data-tchmi-tooling-dynamics" type="application/json">
-{}
-</script>
+
+
 
 
 <script data-tchmi-target-attribute="data-tchmi-scene-bgcolor" type="application/json">
@@ -37,7 +33,160 @@
 }
 </script>
 </div>
-<div id="GCodeEditor_1" data-tchmi-type="TcHmi.Controls.TcHmiCncControls.GCodeEditor" data-tchmi-font-size="16" data-tchmi-height="624" data-tchmi-height-unit="px" data-tchmi-left="728" data-tchmi-left-unit="px" data-tchmi-read-only="False" data-tchmi-selected-line="%ctrl%GCodePathRenderer_1::SelectedSegment%/ctrl%" data-tchmi-top="87" data-tchmi-top-unit="px" data-tchmi-width="406" data-tchmi-width-unit="px">
+<div id="GCodeEditor_1" data-tchmi-type="TcHmi.Controls.TcHmiCncControls.GCodeEditor" data-tchmi-font-size="16" data-tchmi-height="624" data-tchmi-height-unit="px" data-tchmi-left="728" data-tchmi-left-unit="px" data-tchmi-read-only="False" data-tchmi-selected-line="%ctrl%GCodePathRenderer_1::SelectedSegment%/ctrl%" data-tchmi-top="87" data-tchmi-top-unit="px" data-tchmi-width="406" data-tchmi-width-unit="px" data-tchmi-editor-content="(-------------------------------------------------------)
+(PROGRAM:         BECKHOFF_LOGO_72X225.NC               )
+(WRITTEN BY:      D.ZIMBRICH      03.16.2011            )
+(                 APPLICATIONS AND SUPPORT ENGINEER     )
+(                 BECKHOFF AUTOMATION LLC               )
+(                 CENTRAL REGION-USA                    )
+(                                                       )
+(MATERIAL SIZE:   100mm X 250MM                         )
+(SETUP:           ZERO X AND Y ON LOWER LEFT            )
+(                 CORNER; JOG TO X12.1, Y13.88 AND      )
+(                 ZERO X AND Y AGAIN; START PROGRAM     )
+(-------------------------------------------------------)
+N10 G17 G70
+N100 (-------B-------)
+N110 G0 G90 X0.7450 Y0.7841 (ABS START POSITION)
+N120 Z0.250 (M03) (START SPINDLE / ROUTER)
+N130 G1 Z-0.020 F80 (PLUNGE TO CUT DEPTH)
+N130 G91 Y1.3579 F120
+N140 X0.6034
+N150 G2 Y-0.6370 R0.3599
+N160 Y-0.7202 R0.4158
+N170 G1 G90 X0.7450
+N180 G0 Z0.25 (RAISE ROUTER)
+N190 G90 X1.0426 Y1.6404
+N200 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N210 G91 Y0.2731 F120
+N220 X0.0969
+N230 G2 Y-0.2731 R0.1394
+N240 G1 X-0.0969
+N250 G0 G90 Z0.25 (RAISE ROUTER)
+N260 Y1.3283
+N270 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH
+N280 G91 X0.1240 F120
+N290 G2 Y-0.3238 R0.1719
+N300 G1 X-0.1240
+N310 Y0.3238
+N320 G0 G90 Z0.25 (RAISE ROUTER)
+N400 (-------E-------)
+N410 X1.6806 Y0.7851
+N420 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N420 G1 G91 Y1.3587 F120
+N430 X0.7398
+N440 Y-0.2749
+N450 X-0.4138
+N460 Y-0.2365
+N470 X0.4138
+N480 Y-0.2862
+N490 X-0.4388
+N500 Y-0.2868
+N510 X0.4388
+N520 Y-0.2742
+N530 X-0.7398
+N540 G0 G90 Z0.25 (RAISE ROUTER)
+N600 (-------C-------)
+N610 X2.5569 Y1.0474
+N630 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N640 G91 Y0.8490 F120
+N650 G2 X0.8793 R0.4718
+N660 G1 Y-0.2402
+N670 X-0.3329
+N680 Y0.1646
+N690 G3 X-0.2135 R0.1067
+N700 G1 Y-0.7159
+N710 G3 X0.2135 R0.1067
+N720 G1 Y0.2197
+N730 X0.3329
+N740 Y-0.2771
+N750 G2 X-0.8793 R0.4718
+N760 G0 G90 Z0.25 (RAISE ROUTER)
+N800 (-------K-------)
+N810 X3.5745 Y0.7851
+N820 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N830 G91 Y1.3510 F120
+N840 X0.3263
+N850 G90 X3.9008 Y1.6582
+N860 X4.1306 Y2.1438
+N870 G91 X0.3451
+N880 G90 X4.1890 Y1.5378
+N890 X4.4950 Y0.7851
+N900 G91 X-0.3602
+N910 G90 X3.9698 Y1.2391
+N920 X3.9008 Y1.1124
+N930 G91 Y-0.3273
+N940 X-0.3263
+N950 G0 G90 Z0.25 (RAISE ROUTER)
+N1000 (-------H-------)
+N1010 X4.5655 Y0.7851
+N1020 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N1030 G91 Y1.3587 F120
+N1040 X0.3261
+N1050 Y-0.5115
+N1060 X0.2131
+N1070 Y0.5115
+N1080 X0.3261
+N1090 Y-1.3587
+N1100 X-0.3261
+N1110 Y0.5115
+N1120 X-0.2131
+N1130 Y-0.5115
+N1140 X-0.3261
+N1150 G0 G90 Z0.25 (RAISE ROUTER)
+N1200 (-------O-------)
+N1210 X5.5549 Y1.0474
+N1220 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N1230 G91 Y0.8490 F120
+N1240 G2 X0.8793 R0.4718
+N1250 G1 Y-0.8490
+N1260 G2 X-0.8793 R0.4718
+N1270 G0 G90 Z0.25 (RAISE ROUTER)
+N1280 G90 X5.8878 Y1.1049
+N1290 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N1300 G91 Y0.7159 F120
+N1310 G2 X0.2135 R0.1067
+N1320 G1 Y-0.7159
+N1330 G2 X-0.2135 R0.1067
+N1340 G0 G90 Z0.25 (RAISE ROUTER)
+N1400 (-------F-------)
+N1410 X6.5717 Y0.7851
+N1420 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N1430 G91 Y1.3587 F120
+N1440 X0.7659
+N1450 Y-0.2749
+N1460 X-0.4398
+N1470 Y-0.2365
+N1480 X0.4016
+N1490 Y-0.2862
+N1500 X-0.4016
+N1510 Y-0.5610
+N1520 X-0.3261
+N1530 G0 G90 Z0.25 (RAISE ROUTER)
+N1600 (-------F-------)
+N1610 X7.4622 Y0.7851
+N1620 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N1630 G91 Y1.3587 F120
+N1640 X0.7659
+N1650 Y-0.2749
+N1660 X-0.4398
+N1670 Y-0.2365
+N1680 X0.4016
+N1690 Y-0.2862
+N1700 X-0.4016
+N1710 Y-0.5610
+N1720 X-0.3261
+N1730 G0 G90 Z0.25 (RAISE ROUTER)
+N1800 (-------FRAME-------)
+N1810 X0.0 Y0.0
+N1820 G1 Z-0.02 F80 (PLUNGE TO CUT DEPTH)
+N1830 Y2.8539 F120
+N1840 X8.8922
+N1850 Y0.0
+N1860 X0.0
+N1870 G0 G90 Z3.0 (M05) (RAISE ROUTER AND STOP SPINDLE)
+M30
+">
 </div>
 <div id="TcHmiButton_1" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiButton" data-tchmi-height="50" data-tchmi-height-unit="px" data-tchmi-left="224" data-tchmi-left-unit="px" data-tchmi-text="Render" data-tchmi-top="27" data-tchmi-top-unit="px" data-tchmi-width="100" data-tchmi-width-unit="px" data-tchmi-word-wrap="True">
 

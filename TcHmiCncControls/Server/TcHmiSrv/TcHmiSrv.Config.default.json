@@ -4,12 +4,13 @@
     "ALLOW_SSL_CERTIFICATES_HOSTS_ORIGINS": true,
     "AUTO_LOGINUSER": "",
     "AUTO_LOGOFF": "P30D",
+    "AUTO_LOGOFF_WARNING_TIME": "PT30S",
     "BASE_HMI_URL": "",
     "CACHEENABLED": true,
     "CACHEMAXAGE": "P30D",
     "CACHEMAXENTRYSIZE": 1048576,
     "CACHEMAXSIZE": 2097152,
-    "CERTIFICATE": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUQyakNDQXNLZ0F3SUJBZ0lKQUpkcFlhQ3oxK3hFTUEwR0NTcUdTSWIzRFFFQkN3VUFNRWt4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4SFRBYkJnTlZCQU1NRkVSRgpVMHRVVDFBdFR6Wk1UVTFLTVY5eWIyOTBNQjRYRFRJMk1Ea3pNREUwTWpVMU5Gb1hEVEk1TURrek1EQTRNalUxCk5Gb3dSREVMTUFrR0ExVUVCaE1DUkVVeEd6QVpCZ05WQkFvTUVsUjNhVzVEUVZRZ1NFMUpJRk5sY25abGNqRVkKTUJZR0ExVUVBd3dQUkVWVFMxUlBVQzFQTmt4TlRVb3hNSUlCSWpBTkJna3Foa2lHOXcwQkFRRUZBQU9DQVE4QQpNSUlCQ2dLQ0FRRUE2T0RiajNDUERET3ZvTFZpdTNRQkJjVm1TYjNOSlY0U1ZUNUd3eWVLT2VZYldkU05yM25mCmRSVE9GeVExUWdTeFlqeDdVOHFNb3NTVENhSURBbW0zN2pIK09PTHBxUGxpdVJpdTJ3NjRWSUpxR0hJVlpISTEKS2ZTc002Y2RBZVlpMkZsbkJqZWNQMmNtWnJTQVFEK25RdDFwc3RzTlFrOFZMK2pOQ1g5SnZVQnVwTjhJUG1wNAp2Um1tdE9yeTBzY2ZvYXBOR3dvM1JrTnZGL1l1WTdDYmp4M3huRFdvTDgvWUtDYjJxQzdxRmozRVBuSVBhbFRyCnpGT3JGYnkraEVRVm1ZQ1h4eE0wdDA0UlBtRWkrRUhmSy9sY0ZVTnA2ZG0ydFZoSk5rak5hSHlVL0JtTzZCTmsKVWwxTWdvZVRycXR5WTl5NWdpdEZJUnc5aVBQWTVFcWtlUUlEQVFBQm80SEpNSUhHTUdZR0ExVWRFUVJmTUYyQwpDV3h2WTJGc2FHOXpkSWNFZndBQUFZY1FBQUFBQUFBQUFBQUFBQUFBQUFBQUFZSVBSRVZUUzFSUFVDMVBOa3hOClRVb3hnZzlFUlZOTFZFOVFMVTgyVEUxTlNqR0hCTUNvaEFHSEVQNkFBQUFBQUFBQW1YMDc1T0ppMzV3d0hRWUQKVlIwT0JCWUVGRlpXSmtHNUNwbGg0cXJEeGdrYWRSUzdsYm1vTUI4R0ExVWRJd1FZTUJhQUZHaTQ2V01xSWp1MwpQUXN6QU9abFh3TFBnTlFoTUF3R0ExVWRFd0VCL3dRQ01BQXdEZ1lEVlIwUEFRSC9CQVFEQWdXZ01BMEdDU3FHClNJYjNEUUVCQ3dVQUE0SUJBUUE3NldpL0JaVldkVEZhSXpqWXlkdktoUFF0UWJaV1BsNm9VSy9WdmgwYkZ4VE0KNmlYWGlpSUMrUTd4ZklscGdZaEIrd2ErR0E4NCtXTTFTRTkyOFR5bzFDU1ZueFpFbnBFdnQyRkpXaHBDNFhFUApwN3BOWm93R0g0UmJPMjUxYjVpZjVqd0hWcEx1WVdKcVhoV2JwR1h3eWs0RVoyRHF4dVRHcTRpVE9VTnYvVy91Cjhjd3NtdUJ5QWVKR3hSZTdvSEdqQnE4RUdsNUVwTkZuRGdObmNQWUtYc0lxVFlmeHI0dDg2YUp3MlZFZzdXSy8KZ1cxSTIzTnhwUHhzMUxDTVluNHBob2IycjRKV0JkcElRSm9aNm1mOWN2dWo4U0ptRjk1WlF2ZFBxdWlNU0UwYQpLRW5vYzMyUmlwbGkzMjl1U09OdFQyWnY5N1lOZHp0YWtBYU9aeS9GCi0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0KLS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUQ0akNDQXNxZ0F3SUJBZ0lKQUxFUWJtU2dEbmluTUEwR0NTcUdTSWIzRFFFQkN3VUFNRWt4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4SFRBYkJnTlZCQU1NRkVSRgpVMHRVVDFBdFR6Wk1UVTFLTVY5eWIyOTBNQjRYRFRJMk1Ea3pNREUwTWpVMU5Gb1hEVEk1TURrek1EQTRNalUxCk5Gb3dTVEVMTUFrR0ExVUVCaE1DUkVVeEd6QVpCZ05WQkFvTUVsUjNhVzVEUVZRZ1NFMUpJRk5sY25abGNqRWQKTUJzR0ExVUVBd3dVUkVWVFMxUlBVQzFQTmt4TlRVb3hYM0p2YjNRd2dnRWlNQTBHQ1NxR1NJYjNEUUVCQVFVQQpBNElCRHdBd2dnRUtBb0lCQVFDT1hBRWRvcWpITUZ4SEZZdVFyam8yL2JHcTJRUUQwR0FVcGtUeXAzODE0MXpXClNQSE1qNDI3dXlib2huTCtxbGpwTGNaTWRlejhGd3ZsS2lQRzZrcFV0aWhTUXpuZkFZZUEyMW0vWjNGaVRrdVAKaUV3V3E1WHBEcEZVZ1UzQXhyYWI0eXM5SmNNUkhWUVF4Z2dXOFBjOTFwdWVVWkU0ZHJudkhKTWlWSjBUc0YwQQpPVGZCazRsQUtlZ0ZnNXlCVVBsSEg0QW0zbUNCY3ExTzRFYWk1UEdmN0FYZXNpVWJPclczOU42dnRicFhMbnNRCkV2SjRpY3lyVkJTWFhjQ0d3eGtWL0tCMUl5MmliaFYxcmh0S1k2TmZ0SURMeU5CWDlmQjZhQmprL1F5U3I4SmYKMVFvMmJWS1gvS0t0TFp2OUtZR0ZrWXNYWmZpclBqdFpZOE1IZjdzYkFnTUJBQUdqZ2N3d2dja3daZ1lEVlIwUgpCRjh3WFlJSmJHOWpZV3hvYjNOMGh3Ui9BQUFCaHhBQUFBQUFBQUFBQUFBQUFBQUFBQUFCZ2c5RVJWTkxWRTlRCkxVODJURTFOU2pHQ0QwUkZVMHRVVDFBdFR6Wk1UVTFLTVljRXdLaUVBWWNRL29BQUFBQUFBQUNaZlR2azRtTGYKbkRBZEJnTlZIUTRFRmdRVWFManBZeW9pTzdjOUN6TUE1bVZmQXMrQTFDRXdId1lEVlIwakJCZ3dGb0FVYUxqcApZeW9pTzdjOUN6TUE1bVZmQXMrQTFDRXdEd1lEVlIwVEFRSC9CQVV3QXdFQi96QU9CZ05WSFE4QkFmOEVCQU1DCkFRWXdEUVlKS29aSWh2Y05BUUVMQlFBRGdnRUJBRW1NZ1VJaDBDcTNGalV1NDVjRFJORzlWRlpSaEJBV0dOeHIKQnUwZ1ZYZW9tQk56aGJEekFVUUlLbDUyTlFwK3dOdi9kU1JkV1QzREt6MVY0TUZKRnBWcENhQW43SFBEajN2TQpPQjlMVTFnTENUbnpsM0JqRy9NdjJwUzRHWTJYbTdQYXB1UDVzbjRGSjBPSjByajVaaXpCSXpraDFKaDA5d241CnIvS0UvN0ZzMDIwd3ZjSm5oK1cxZTRWOEVXaDJ2cW5LOUhCQ0N3ck0veTBSKzBzbmltZ1dBV2xRbWJscGpXQVAKMk5WUjhZRkNwU2p0bDdzYVFBMHJCeFdLMVNQUlR3cVRRQmtDSkhVa09UU2ROVUFGUXVWYUZkZE5KbUhtcUUyWQpucU1TOHhjeS9PMkVsSGY3aWpiSTlVM2h4dmwrY1NPMmZ2YkJGWkJIK08va2lYcURMQjQ9Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K",
+    "CERTIFICATE": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUQyakNDQXNLZ0F3SUJBZ0lKQUppanZrM2VSK0drTUEwR0NTcUdTSWIzRFFFQkN3VUFNRWt4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4SFRBYkJnTlZCQU1NRkVSRgpVMHRVVDFBdFR6Wk1UVTFLTVY5eWIyOTBNQjRYRFRJMk1USXdPVEU1TkRRd05Wb1hEVEk1TVRJd09URXpORFF3Ck5Wb3dSREVMTUFrR0ExVUVCaE1DUkVVeEd6QVpCZ05WQkFvTUVsUjNhVzVEUVZRZ1NFMUpJRk5sY25abGNqRVkKTUJZR0ExVUVBd3dQUkVWVFMxUlBVQzFQTmt4TlRVb3hNSUlCSWpBTkJna3Foa2lHOXcwQkFRRUZBQU9DQVE4QQpNSUlCQ2dLQ0FRRUFzeFo1NDRzZ2tONnFNTFFIdms0QzhXcHpjRHlwMkszUEV3TlJzUTFoKzRkNFVPM1JReldZCk5TaWtXWXp2eGRmTldqVlRQc3ltNjFiOHZ1akZaTmRRam5VTWpZVDI1S2ptTGJBckVvV2ZQN2tTTCtYQjFvREYKNVlEN1lFTWw3NnlHcFF2SU5hUVZya0xNeWxXTUhpMUM2eXdWM2lEMnltVnk0Rnp4TmNsNnBzYlJ6RWd0T3JadApzVVJJTHRCNEhuR1JRcEo3MUM2Znk0Q2EzaEIxVndGbGpXakxBd0p3WHZQZnhNQXNkbm1YeXFGZ1p2SklnQVF2Cnp4cnNpQldwT2xGUzFvN04waGk1MHR3WUYyL1FhQk9HQi9NUVk0b1ZJbmhVem4vMERHcDFGakVTb1Ftc05RemwKVnl6UnpmMmtNMUZhMDJuZmt0UVZ6R3VBL1NQb1VQcXZid0lEQVFBQm80SEpNSUhHTUdZR0ExVWRFUVJmTUYyQwpDV3h2WTJGc2FHOXpkSWNFZndBQUFZY1FBQUFBQUFBQUFBQUFBQUFBQUFBQUFZSVBSRVZUUzFSUFVDMVBOa3hOClRVb3hnZzlFUlZOTFZFOVFMVTgyVEUxTlNqR0hCS3dYTHd1SEVQNkFBQUFBQUFBQW1YMDc1T0ppMzV3d0hRWUQKVlIwT0JCWUVGTENtVHdMSHlPQTV1cHJPYUs3cGFoL3d1dGJNTUI4R0ExVWRJd1FZTUJhQUZJeFFFZHFiZGkzNAo0cElmNHJZVnZPYWlHclRGTUF3R0ExVWRFd0VCL3dRQ01BQXdEZ1lEVlIwUEFRSC9CQVFEQWdXZ01BMEdDU3FHClNJYjNEUUVCQ3dVQUE0SUJBUUIzR2hVM3QzaXFwenRuZ1Zva1VCeVVmNi9wak9PQ2tsRXVFZUFvcWxOR29xaEEKcCtSanhLd1pvQzQzbmV6cVNYaGswQlVoWXJvVStDQ2pjbFpFdWF6ZnVvMU1TaVlQMkZqSk03V2lCb2ZPUmZrKwp0QzlEWXZTTEVPSy9xUE5TM05MRW10T0YrbXdGQTNKUWQ1MnBUc2dMVEVudzF4T01vR1VEdFF5d01GbWJZT3dPCjlnS2xvTm9NR1BQZUpmVkJTUGZIQ3BxbWplejhOYW1mWWhuUGxzVkE4U21DWWNqSzNkSHEyUlpleGxlUXJGeUwKUnVtaHBMSVlybXdrM2Y0a3hWbm85aHJkbzljWEdYdW5ZTEFDWVloa0tGZjh0N1drL1NtVCsvL2ppaVdkRVJjLwpsYzlHbnpLK0dCQm9FZHM1UC9pT2RWaGo4anJoVjRjRWRDOWNsNXh6Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0KLS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUQ0akNDQXNxZ0F3SUJBZ0lKQU5NQng2MmhlVTRZTUEwR0NTcUdTSWIzRFFFQkN3VUFNRWt4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4SFRBYkJnTlZCQU1NRkVSRgpVMHRVVDFBdFR6Wk1UVTFLTVY5eWIyOTBNQjRYRFRJMk1USXdPVEU1TkRRd05Wb1hEVEk1TVRJd09URXpORFF3Ck5Wb3dTVEVMTUFrR0ExVUVCaE1DUkVVeEd6QVpCZ05WQkFvTUVsUjNhVzVEUVZRZ1NFMUpJRk5sY25abGNqRWQKTUJzR0ExVUVBd3dVUkVWVFMxUlBVQzFQTmt4TlRVb3hYM0p2YjNRd2dnRWlNQTBHQ1NxR1NJYjNEUUVCQVFVQQpBNElCRHdBd2dnRUtBb0lCQVFDU0RKclJBejljY1I1TjFHZ1lSVTIzK00xTC9ub2d6VlN2V2FJWWdjY2dNeGcrCjRkSkdwYzU2M01kaW1BaWRsb05TeUZFUXFqdG9qSEtrYjVTd1kyL3VCYVh4WlJKMW1EQy83YUdmVlVmVWZ2SjUKaThnUXJ6UVZqZy9qUVM1eTE3TXY3Vy9vTnZYQnhRU2orcDMyT1o3d3FTTzNBbitMeU9ESVFtSzdyRWc1cmo0bQp1aHJUdk9yakQ5bk5RREJMNWtWVFk2VlppazhIWTJCWDNJZC8wVU5CTWU3REkrd0NERjVWcDlxTEsyY3dwNzFICnBSYnE2VTVIc0FSQ0o4NDA5OFZneWJhR01IYVRFNXBieTBld1hBejNTRlUrSHZPQ0tucnM1NzAwekFDTGhxeDAKd0VIOE1uWWcxVVZSZG90VTZxb3puNDl2TEVnamE5eU1lTmQ4dHcxakFnTUJBQUdqZ2N3d2dja3daZ1lEVlIwUgpCRjh3WFlJSmJHOWpZV3hvYjNOMGh3Ui9BQUFCaHhBQUFBQUFBQUFBQUFBQUFBQUFBQUFCZ2c5RVJWTkxWRTlRCkxVODJURTFOU2pHQ0QwUkZVMHRVVDFBdFR6Wk1UVTFLTVljRXJCY3ZDNGNRL29BQUFBQUFBQUNaZlR2azRtTGYKbkRBZEJnTlZIUTRFRmdRVWpGQVIycHQyTGZqaWtoL2l0aFc4NXFJYXRNVXdId1lEVlIwakJCZ3dGb0FVakZBUgoycHQyTGZqaWtoL2l0aFc4NXFJYXRNVXdEd1lEVlIwVEFRSC9CQVV3QXdFQi96QU9CZ05WSFE4QkFmOEVCQU1DCkFRWXdEUVlKS29aSWh2Y05BUUVMQlFBRGdnRUJBSklIdXpjQ2w1Rk5WQ1U4RFNwdWFueGhQNHFBbGVaQUduQTYKZElyUlIrdjBmUUUzVFhkUE01dFlwMDlIN0JnTkx6ckpCYXZZZXZFR2tDZ29VaEo3alkvUFJwUzlTeFZQckYweQoxYWlXR2NtUjh5MHlrOUd1SnhlcDlkdEszRDFhNVg4aXplRmh5aEx0bE5XRXVGYW5VcmhSMmNsbmtXSjJrSTVHCmh3SHBwU01RYi8wRFdQUVA2dU1QMG1nVlk4dThkSnQwL2g0eVZ2SE9iNTdLMnlqemhWUXd1VWRIL3ZqVGwzSVgKT3ZWUllHempwMHBSSTEvdW9YWGhTeUtzbVlKcXZrR0ZJVzY5NEkwMnFSZkdqSGk1Wno3T3g1WFBGalVSZGdnTgptbzAwR2owUVgrOC9CSGhOSjJkYlhIUytucHd6bk1id25scllERFZhd21uYmRZYW1OSUU9Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K",
     "CERTIFICATEEXPIRATION": "P1095DT18H",
     "CHECKSUMENABLED": true,
     "CHUNKSIZE": 1048576,
@@ -89,7 +90,7 @@
     "FILESREGEX": [
         {
             "ENABLE_GZIP": true,
-            "FILESHTTPHEADERS": "Content-Security-Policy: frame-src 'self'; frame-ancestors 'self' 127.0.0.1:* localhost:* *.localhost:*\r\n Content-Type: text/html",
+            "FILESHTTPHEADERS": "Content-Security-Policy: frame-src 'self'; media-src 'self'; frame-ancestors 'self' 127.0.0.1:* localhost:* *.localhost:*\r\n Content-Type: text/html",
             "REGEX": ".*\\.(htm|html|shtml)$"
         },
         {
@@ -234,12 +235,13 @@
     "HTTP_FLOODPROTECTION": 100,
     "INITTIMEOUT": "PT10S",
     "KEEP_ALIVE": "PT40S",
-    "KEY": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1JSUV2Z0lCQURBTkJna3Foa2lHOXcwQkFRRUZBQVNDQktnd2dnU2tBZ0VBQW9JQkFRRG80TnVQY0k4TU02K2cKdFdLN2RBRUZ4V1pKdmMwbFhoSlZQa2JESjRvNTVodFoxSTJ2ZWQ5MUZNNFhKRFZDQkxGaVBIdFR5b3lpeEpNSgpvZ01DYWJmdU1mNDQ0dW1vK1dLNUdLN2JEcmhVZ21vWWNoVmtjalVwOUt3enB4MEI1aUxZV1djR041dy9aeVptCnRJQkFQNmRDM1dteTJ3MUNUeFV2Nk0wSmYwbTlRRzZrM3dnK2FuaTlHYWEwNnZMU3h4K2hxazBiQ2pkR1EyOFgKOWk1anNKdVBIZkdjTmFndno5Z29KdmFvTHVvV1BjUStjZzlxVk92TVU2c1Z2TDZFUkJXWmdKZkhFelMzVGhFKwpZU0w0UWQ4citWd1ZRMm5wMmJhMVdFazJTTTFvZkpUOEdZN29FMlJTWFV5Q2g1T3VxM0pqM0xtQ0swVWhIRDJJCjg5amtTcVI1QWdNQkFBRUNnZ0VBQTAzOWo2R0hSaU1Ob1BneCtIc0M4TFFHYVpGNThjZk45c3UxY1Z1RVNLSU4KVFU4STI2NmREeXBHYW1tbkg5SzFPYkdtQm1CZmNvZmJsazFvUVlhQ2g2eko4TUMzbENCRjJGNlRUS1IrMVNRcwpvVUF0TVltMVcyMFBiSVE0a3loUzRrTVNoVElRMDQyQksvL3Z1Zm10US9Pa1psZFpidEYwZVlPU05VcExINVpkCmkvTkk5MTZlYTJRWjhOdW1zSmpDMFB6SklJRDM3WTIrM0w1OG9vV2lPdExSVEdQbUpURUNaekVQYUFLOU9JSXUKYkxGNkFGWHFxajVLN3J4VDVLcTdxY2tMdUNSdUZUM2RVNFVxTlV6b1FhbWdEZFZsU3pOTUpUZTZVK2NHdXZqVgpNMHJLbml0dnJjd2VVcEZCN2FGT2FLcjNpUGVXOUNrRU1ObEVWaTVFb1FLQmdRRCswUTE0YVYxbUZIVkNhNDVlCkxtMUV3WnJBcUVQbFZ3VnFDMlhzNUZzWlNPYkJxem9McCtmZUQvak1qUlJ3TWlZZ2swUHVrSnhHbU1XUFV5K0IKNExZZ3dvWGFQcEFaTTRjQzFQUkNQL1REY2dOb215ejR3NnM0VUVGNE45L05ydi91ZEpDR3VWWHJ3dFNOdnlhQQpFbHR2eTM0MHJOUXY3eEhjN3ZoQXlwK0VYUUtCZ1FEcDlia1YrN1B4bjdDdi95YkFuZVZOZE5EQmZ0dzVCRUNvCmJJbEZFczNlbzRUSGpxaFZOaHZXemdGb0JaZW81TTYySlcwL3UzYmJIQ3M5RDBleUxoNGJQQlZOY25NVWNybXYKNDRKc2JhdnNPU3JoZFVqSCtGTUNZZElmMG91Q005T1doNG1iZGt1TkpEd3YvRE0rMjlYSHNkMmpJWTRvaUh1eApCR0xFMkluZXpRS0JnQVQ1RVhrN0hTNkQwYklGSlZjak10QzNzb3gxL0RVNm1JbDBSWDMxQ3U0WVpTQjhkZnFLClFWVXRISjdwVmUvR21zWGgrZDVyQmhHK280UmpqRGJOcXVCQ3k1Znh4cUFuU0VnKzNiRjVUQTZRYUE2ZmtLWWUKTTNZNjRydzA0dkpCcXc3OVNXREh0eXlOdGRZNlY4Y0NGTFMrMU95MFBzUGN0NDJIUUdNTFVVZWxBb0dCQU1lUgpTanNkUklaRUlIUlFJbDlGa0paOG9hR2NOQUFTeDVDalhJaG1IT1BmK2VBN3FRMWVwV3FhdVFwaFV0ZkhyU2drClRzZUJna1l2QmhjRWxMVEJyLzZ0UnNLVWNPT3RaUVZLL1RLK2JsdUcvRFByVnBUMUZ1RytUWDNGbkNrSlNtQnAKNXhDTVhLL2RpOVdtdkpQTzg5RnV3RTlwelJoNEs0SjQ2a05kTG1XMUFvR0JBT1oxUDNEZ3RRTTVDYjI1cW9lWQpJMVRZbmh2MWVwSW1LN1JNblZwWnlLSFhtbWZwdEVDK0hiWmNHczY4bTJRa2NMalpyaW40UmdHaTZZSG5pa25UCjh0QVJmVCtEblVGS1ZjSS9hZGhRT21ZdGN3KzJvMG1IRCs1N2hTb3I0RFYvakZKTE43b3NZMkMrK1BrUTJ0WG8KQUZPZ0tsS3ZsaGZjM3g2TTYyRmNDbTI5Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+    "KEY": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1JSUV2Z0lCQURBTkJna3Foa2lHOXcwQkFRRUZBQVNDQktnd2dnU2tBZ0VBQW9JQkFRQ3pGbm5qaXlDUTNxb3cKdEFlK1RnTHhhbk53UEtuWXJjOFRBMUd4RFdIN2gzaFE3ZEZETlpnMUtLUlpqTy9GMTgxYU5WTSt6S2JyVnZ5Kwo2TVZrMTFDT2RReU5oUGJrcU9ZdHNDc1NoWjgvdVJJdjVjSFdnTVhsZ1B0Z1F5WHZySWFsQzhnMXBCV3VRc3pLClZZd2VMVUxyTEJYZUlQYktaWExnWFBFMXlYcW14dEhNU0MwNnRtMnhSRWd1MEhnZWNaRkNrbnZVTHAvTGdKcmUKRUhWWEFXV05hTXNEQW5CZTg5L0V3Q3gyZVpmS29XQm04a2lBQkMvUEd1eUlGYWs2VVZMV2pzM1NHTG5TM0JnWApiOUJvRTRZSDh4QmppaFVpZUZUT2YvUU1hblVXTVJLaENhdzFET1ZYTE5ITi9hUXpVVnJUYWQrUzFCWE1hNEQ5CkkraFErcTl2QWdNQkFBRUNnZ0VBSkY4R05qNUZTT2JQN2NCQ2FsWHhweElWaTgvbU5zbGw2dGlidUxlZEZMWjQKcXdjQm53SzlmTjVhTW8yN0RKVTljWHF2QTJ3UTRtN3lPZHVRYTJDSFRjZGIyMG9MMG5peTlzaDJsdlpvVjByQQo5TlZXdnJlOGVWWHV0NmdyaGplbHlOTlJ3QU1wSEJFWkFtYkpaRCtRL2E0Z2F0S0xES1A1NXJNNWtkRHZoZnMzCmlPOXhUanNYVTF2TGxHbFdMa0dFeEZRMlNkWXN2eXVGcW4waDlNVFhDdkxxR3o1UmhrcDkybjJESFJNcmxNVjAKRDNnRWNWQ01HT2o2YXBhVkRTNUM1VGNGcHlIcm8rWGlidkJ2UDVsVzFVK2srL2k5VzZhSTdrYzBZUVJnZHZobApHODl1SVBXb3JieFBtaHVUdzJjdGlBL201cy9rZzlvM3g0YWJUa0NFWVFLQmdRRHdLQ090eTVqZUpBUzVCODJCCnRNWFlZSlRxenFUNEpPdDFweEhJVlRjYnZOQzQ0S1g2ZytYQzZPQXpTTjMwdHRKQ2srTS93OXl6WnkvL3ZaZnoKWC85a29EUWgxUFlOajZDMXVZUThyVWU5dk03djNHaG9mTi81QVl3T1ZqV3B5eDJ2R005UjBBbmp2Lzl4by9JKwpoU0ZhMnhIR01kRWROblJicW5aczVnOXJKd0tCZ1FDKzV2cmZHOG1pTXlMaUM2VElmWnBHM2xzUmxCYTBETDhpCnR0aEc0TTd5VGtSLzRPR3lScSsyRGluMElLMXZUUzZ4R1JzeEJlcGZhWGxoNU5Kc0haTDZMNHdNRThNdW9jRmMKQ3RwRFh1eTlsa3dNNnJxT2NVZ2F4bkw3RG8wV0tjanorUlNvQTUzWUdJL3hFQVNYU003YUdDcmhxaDlwVE1sVwptc0lMenJUbWVRS0JnR0hpZW1oa0M3Sy9TNDEvT0t3ZFdtYVBOeU5kaHEvOW5Gc2Y5WWVKOUNSQ0dYREJYK1Z6CnpUcGNZTVdHZGJGQXN3S2Y5SWdROU92S3F5MjV3UzFaZTJjd1JROWxGY1VCUGFmVUxhbnRsc2duSk5GdkxMOHAKNXNBL2VTNSt4UENuOFRsbEMxdDFTQktrTnlIQ2lRSWlrUzNQRExlVHBvQVpxZU9TM3lJVHcwVVJBb0dCQUkzVQo2R0Nvc1liYnZUZjZkS1FzaFZuUHpCTmtWZlhSWHBSNUNuaW1mN3FRb2Qzc2cyTERsN3FJRFcxK2RieXl1RlVGCmxTazMvdWlDWVpkMHZVMXNMNDNIazZKSmNJTU4xSzRBdGliRnVOZ21lVHhEalBWVmZyKzkzeUZkcno3ZkxwanMKM3dieElPMnpXZ1k4NDF4TzBMaENxbUZjMXRlU0lDaEM5SlozTGZucEFvR0JBS2NEcGk4QXUzZzU4QnFYaFkzRQpKanJyVXJCVjB2dUhLMk04Ly95d2VjRGN4b3lpNXZ3VFpTS09TSUMvT0xNL0pDc2xHWWR3aU85MmR1WkNXSFhiCjYzYy9zOHZEaUF0bVVjQkF6MlJWdlNyaElYUk5BQlBhd3FNOERBT3RSL3M5Q3o5T29pbStFNDNGOWFsaG55NUgKbEdQYnVTSjdSek5xWHpaNjJnQnk2TGlpCi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
     "KEYPASSWORD": "",
     "MAXCONNECTIONSPERCLIENT": 32,
     "MAXHTTPHEADERSIZE": 32768,
     "MAXREQUESTSIZE": 1048576,
     "MAXSESSIONS": 128,
+    "OAUTHAUTHORIZATION_2_0": {},
     "PERMESSAGEDEFLATEENABLED": true,
     "PROJECTNAME": "TcHmiCncControls",
     "PROJECTVERSION": "1.0.0.0",
@@ -249,8 +251,8 @@
     "REQUIREAUTH": 1,
     "REQUIRE_CLIENT_CERTIFICATE": false,
     "SAMESITE_ATTRIBUTE": 2,
-    "SELFSIGNEDROOTCA": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUQ0akNDQXNxZ0F3SUJBZ0lKQUxFUWJtU2dEbmluTUEwR0NTcUdTSWIzRFFFQkN3VUFNRWt4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4SFRBYkJnTlZCQU1NRkVSRgpVMHRVVDFBdFR6Wk1UVTFLTVY5eWIyOTBNQjRYRFRJMk1Ea3pNREUwTWpVMU5Gb1hEVEk1TURrek1EQTRNalUxCk5Gb3dTVEVMTUFrR0ExVUVCaE1DUkVVeEd6QVpCZ05WQkFvTUVsUjNhVzVEUVZRZ1NFMUpJRk5sY25abGNqRWQKTUJzR0ExVUVBd3dVUkVWVFMxUlBVQzFQTmt4TlRVb3hYM0p2YjNRd2dnRWlNQTBHQ1NxR1NJYjNEUUVCQVFVQQpBNElCRHdBd2dnRUtBb0lCQVFDT1hBRWRvcWpITUZ4SEZZdVFyam8yL2JHcTJRUUQwR0FVcGtUeXAzODE0MXpXClNQSE1qNDI3dXlib2huTCtxbGpwTGNaTWRlejhGd3ZsS2lQRzZrcFV0aWhTUXpuZkFZZUEyMW0vWjNGaVRrdVAKaUV3V3E1WHBEcEZVZ1UzQXhyYWI0eXM5SmNNUkhWUVF4Z2dXOFBjOTFwdWVVWkU0ZHJudkhKTWlWSjBUc0YwQQpPVGZCazRsQUtlZ0ZnNXlCVVBsSEg0QW0zbUNCY3ExTzRFYWk1UEdmN0FYZXNpVWJPclczOU42dnRicFhMbnNRCkV2SjRpY3lyVkJTWFhjQ0d3eGtWL0tCMUl5MmliaFYxcmh0S1k2TmZ0SURMeU5CWDlmQjZhQmprL1F5U3I4SmYKMVFvMmJWS1gvS0t0TFp2OUtZR0ZrWXNYWmZpclBqdFpZOE1IZjdzYkFnTUJBQUdqZ2N3d2dja3daZ1lEVlIwUgpCRjh3WFlJSmJHOWpZV3hvYjNOMGh3Ui9BQUFCaHhBQUFBQUFBQUFBQUFBQUFBQUFBQUFCZ2c5RVJWTkxWRTlRCkxVODJURTFOU2pHQ0QwUkZVMHRVVDFBdFR6Wk1UVTFLTVljRXdLaUVBWWNRL29BQUFBQUFBQUNaZlR2azRtTGYKbkRBZEJnTlZIUTRFRmdRVWFManBZeW9pTzdjOUN6TUE1bVZmQXMrQTFDRXdId1lEVlIwakJCZ3dGb0FVYUxqcApZeW9pTzdjOUN6TUE1bVZmQXMrQTFDRXdEd1lEVlIwVEFRSC9CQVV3QXdFQi96QU9CZ05WSFE4QkFmOEVCQU1DCkFRWXdEUVlKS29aSWh2Y05BUUVMQlFBRGdnRUJBRW1NZ1VJaDBDcTNGalV1NDVjRFJORzlWRlpSaEJBV0dOeHIKQnUwZ1ZYZW9tQk56aGJEekFVUUlLbDUyTlFwK3dOdi9kU1JkV1QzREt6MVY0TUZKRnBWcENhQW43SFBEajN2TQpPQjlMVTFnTENUbnpsM0JqRy9NdjJwUzRHWTJYbTdQYXB1UDVzbjRGSjBPSjByajVaaXpCSXpraDFKaDA5d241CnIvS0UvN0ZzMDIwd3ZjSm5oK1cxZTRWOEVXaDJ2cW5LOUhCQ0N3ck0veTBSKzBzbmltZ1dBV2xRbWJscGpXQVAKMk5WUjhZRkNwU2p0bDdzYVFBMHJCeFdLMVNQUlR3cVRRQmtDSkhVa09UU2ROVUFGUXVWYUZkZE5KbUhtcUUyWQpucU1TOHhjeS9PMkVsSGY3aWpiSTlVM2h4dmwrY1NPMmZ2YkJGWkJIK08va2lYcURMQjQ9Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K",
-    "SELFSIGNEDROOTCAKEY": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1JSUV2Z0lCQURBTkJna3Foa2lHOXcwQkFRRUZBQVNDQktnd2dnU2tBZ0VBQW9JQkFRQ09YQUVkb3FqSE1GeEgKRll1UXJqbzIvYkdxMlFRRDBHQVVwa1R5cDM4MTQxeldTUEhNajQyN3V5Ym9obkwrcWxqcExjWk1kZXo4Rnd2bApLaVBHNmtwVXRpaFNRem5mQVllQTIxbS9aM0ZpVGt1UGlFd1dxNVhwRHBGVWdVM0F4cmFiNHlzOUpjTVJIVlFRCnhnZ1c4UGM5MXB1ZVVaRTRkcm52SEpNaVZKMFRzRjBBT1RmQms0bEFLZWdGZzV5QlVQbEhINEFtM21DQmNxMU8KNEVhaTVQR2Y3QVhlc2lVYk9yVzM5TjZ2dGJwWExuc1FFdko0aWN5clZCU1hYY0NHd3hrVi9LQjFJeTJpYmhWMQpyaHRLWTZOZnRJREx5TkJYOWZCNmFCamsvUXlTcjhKZjFRbzJiVktYL0tLdExadjlLWUdGa1lzWFpmaXJQanRaClk4TUhmN3NiQWdNQkFBRUNnZ0VBTUFiK0lWOWxEWDVWUTI0VFhjWkp3WStwUnZoY0VHVldaT0VMVmNvSWNzZTMKNUZ0THFEV3VIVzJ3WExZdlNaZHkwNGdyNUZQTWxlZTRqYUcvM0RYaXlkMkNrTzQ1TWZFMEk5YmMybVF0cm5xMwpwejdXWExlYXBidlNiKzRIcTBmZkI0eUdZK1MvZ0tDaVlkNU5rRi9QS2IralZMQTBEQmFSK0FkdDVDRWp0U1pECjRIZDJ4NjhjVjRpbDg0cU8zYXdEMVNtT2FSN0M3YWhaTXlEY3J1Nmxhd0lIREtPSnRtZkNta1JnamU0Tk5GZ24KSjJwWldseWtsMWZ3NmJNTkxvSDNEU2NyTWN4bnNrNm9udWtpTXBoVjdOMTBiNHRXR1A5L2F3dDFJSkFlTnRPcQpJZE1WOWNpSllSV05vS2M1L1RpcTA5Q29RdjI5NllkblUyZy9rUTVSZ1FLQmdRREl4NUg1Qy9ETmlCZHg0MXpyCnpPdHkzdEdWQXl1QWE3Um1WSW1KMEZudnY2SzlmOTVMdC8zSkYwOEcrS0o3VlZhaVRZREdDbGs3UXVER0M5UGsKV2NFOGRwUWFwckVhWk5NejRkazYzSXRmYTJKcFZJZXphKzlCMU4rTyttWWk2MXNSYmN4eHhPeEVsUTdxK01COQpDdVJMalF2aHpoMmJpSk55Nlg4bnVTWXh1d0tCZ1FDMWd6UUFaMithT2dSMUhML3FQenhEM1NsUDlQcEVnd0dQCnVFdGtrdDZCMkd0WWpLWDRvSVJ4eDVZaCtkUmlrbG1UNVhON1VXSHRkUDdOSUFWd1B4UmVpeGpiMksrRU1TUjQKRG1keWdaZHJoQVJFN3p1czNKWEpqSGVudy9NRm83SlRwdXZvRWUzK283NGxIbk8ya3FYU0xwT045eE5TN29DZwpudlBzMzNQV0lRS0JnUUNWNjY4cjc2YVhVZzl2a3Y1SGRIUTdDZllrOW9EOUcyOVJHYjY1a1VJV3ExbXhkbEZlCjZMd3Y4NSttN1BFbWRzcUIxcTFaTTFEOTF5cFB0M1U1Qld3czRiNGxTR0xsK25OYVFrSWFtYVBZVkM3Zng2YXMKYXVQMG5DZHljN2JnVEMxc0RqaWlteEJ4Qlh4bUoraFRkbGFSczNnejI5eHZ6c09MQXA5WDRnQ0xFUUtCZ1FDZgowQU1yRCtjOUhUUHJnUUtnVmtqVFg1Z09KQjF0MFFMQTdYekQ4bVFpWXRBd3lMVWc4UU5yd2xTM1dXWGIzQXN1Cm9tbEkvR0NDVis0MzRLZXBLb0RldFEyUUUzcUZvMWIrdFgvelc1SmNRWUlZeDZIOUVzSjNFRXdSMC83V3lrZ3EKU3QrT0ZxczY5aVJtUGllWGFnckJ3ZXg4cER2Sld1QzVpdm90WnBod3dRS0JnSGJNWXJ3L2p3VzJ3SEU0bHhLSwp5cjJvbHNmTGtCMk8rMWFEZ0krZ2tRek1OU0JFTG81dHJvbUlraVVUaDBDejc4OXZoZ05aM2g5c1dDV0RhMENMCjFqdUwvUzJQc1lra2xPWEZMa0ZHQWJIL2xyUW1jN1JTdlF6dEhoaHFGNFMzdFFvZ0JtUWJrYm9nUnEvYTI3Sm0KV2IwdzMvdFVpY2JGRHJ3TGYwOStaSW1QCi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+    "SELFSIGNEDROOTCA": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUQ0akNDQXNxZ0F3SUJBZ0lKQU5NQng2MmhlVTRZTUEwR0NTcUdTSWIzRFFFQkN3VUFNRWt4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4SFRBYkJnTlZCQU1NRkVSRgpVMHRVVDFBdFR6Wk1UVTFLTVY5eWIyOTBNQjRYRFRJMk1USXdPVEU1TkRRd05Wb1hEVEk1TVRJd09URXpORFF3Ck5Wb3dTVEVMTUFrR0ExVUVCaE1DUkVVeEd6QVpCZ05WQkFvTUVsUjNhVzVEUVZRZ1NFMUpJRk5sY25abGNqRWQKTUJzR0ExVUVBd3dVUkVWVFMxUlBVQzFQTmt4TlRVb3hYM0p2YjNRd2dnRWlNQTBHQ1NxR1NJYjNEUUVCQVFVQQpBNElCRHdBd2dnRUtBb0lCQVFDU0RKclJBejljY1I1TjFHZ1lSVTIzK00xTC9ub2d6VlN2V2FJWWdjY2dNeGcrCjRkSkdwYzU2M01kaW1BaWRsb05TeUZFUXFqdG9qSEtrYjVTd1kyL3VCYVh4WlJKMW1EQy83YUdmVlVmVWZ2SjUKaThnUXJ6UVZqZy9qUVM1eTE3TXY3Vy9vTnZYQnhRU2orcDMyT1o3d3FTTzNBbitMeU9ESVFtSzdyRWc1cmo0bQp1aHJUdk9yakQ5bk5RREJMNWtWVFk2VlppazhIWTJCWDNJZC8wVU5CTWU3REkrd0NERjVWcDlxTEsyY3dwNzFICnBSYnE2VTVIc0FSQ0o4NDA5OFZneWJhR01IYVRFNXBieTBld1hBejNTRlUrSHZPQ0tucnM1NzAwekFDTGhxeDAKd0VIOE1uWWcxVVZSZG90VTZxb3puNDl2TEVnamE5eU1lTmQ4dHcxakFnTUJBQUdqZ2N3d2dja3daZ1lEVlIwUgpCRjh3WFlJSmJHOWpZV3hvYjNOMGh3Ui9BQUFCaHhBQUFBQUFBQUFBQUFBQUFBQUFBQUFCZ2c5RVJWTkxWRTlRCkxVODJURTFOU2pHQ0QwUkZVMHRVVDFBdFR6Wk1UVTFLTVljRXJCY3ZDNGNRL29BQUFBQUFBQUNaZlR2azRtTGYKbkRBZEJnTlZIUTRFRmdRVWpGQVIycHQyTGZqaWtoL2l0aFc4NXFJYXRNVXdId1lEVlIwakJCZ3dGb0FVakZBUgoycHQyTGZqaWtoL2l0aFc4NXFJYXRNVXdEd1lEVlIwVEFRSC9CQVV3QXdFQi96QU9CZ05WSFE4QkFmOEVCQU1DCkFRWXdEUVlKS29aSWh2Y05BUUVMQlFBRGdnRUJBSklIdXpjQ2w1Rk5WQ1U4RFNwdWFueGhQNHFBbGVaQUduQTYKZElyUlIrdjBmUUUzVFhkUE01dFlwMDlIN0JnTkx6ckpCYXZZZXZFR2tDZ29VaEo3alkvUFJwUzlTeFZQckYweQoxYWlXR2NtUjh5MHlrOUd1SnhlcDlkdEszRDFhNVg4aXplRmh5aEx0bE5XRXVGYW5VcmhSMmNsbmtXSjJrSTVHCmh3SHBwU01RYi8wRFdQUVA2dU1QMG1nVlk4dThkSnQwL2g0eVZ2SE9iNTdLMnlqemhWUXd1VWRIL3ZqVGwzSVgKT3ZWUllHempwMHBSSTEvdW9YWGhTeUtzbVlKcXZrR0ZJVzY5NEkwMnFSZkdqSGk1Wno3T3g1WFBGalVSZGdnTgptbzAwR2owUVgrOC9CSGhOSjJkYlhIUytucHd6bk1id25scllERFZhd21uYmRZYW1OSUU9Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K",
+    "SELFSIGNEDROOTCAKEY": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1JSUV2Z0lCQURBTkJna3Foa2lHOXcwQkFRRUZBQVNDQktnd2dnU2tBZ0VBQW9JQkFRQ1NESnJSQXo5Y2NSNU4KMUdnWVJVMjMrTTFML25vZ3pWU3ZXYUlZZ2NjZ014Zys0ZEpHcGM1NjNNZGltQWlkbG9OU3lGRVFxanRvakhLawpiNVN3WTIvdUJhWHhaUkoxbURDLzdhR2ZWVWZVZnZKNWk4Z1FyelFWamcvalFTNXkxN012N1cvb052WEJ4UVNqCitwMzJPWjd3cVNPM0FuK0x5T0RJUW1LN3JFZzVyajRtdWhyVHZPcmpEOW5OUURCTDVrVlRZNlZaaWs4SFkyQlgKM0lkLzBVTkJNZTdESSt3Q0RGNVZwOXFMSzJjd3A3MUhwUmJxNlU1SHNBUkNKODQwOThWZ3liYUdNSGFURTVwYgp5MGV3WEF6M1NGVStIdk9DS25yczU3MDB6QUNMaHF4MHdFSDhNbllnMVVWUmRvdFU2cW96bjQ5dkxFZ2phOXlNCmVOZDh0dzFqQWdNQkFBRUNnZ0VBQVJBZ2JGY0d0Z2lJdk81SDE2MWhkRzVXS0RCdytSNGxlS1ZCWGNaTUNicjEKZVRleGpSd1YxYVVYdW1yNjNSTEVYK3pmVWl5N0EvYkp1dEtwRldPVDQvcWNpNVk5dlNkZmEzWXlUL09SODBUOQpSTTgwcEpKeDRacElHVkpYSVRUYXRBV1pZK3BLZlorT2VoY1A0VVBvR1Q1UjZUb1diWkVIdWMxcDVJM0xkTWdDCkVOY2xBb1NKRUVRelVRckpDTitUMWJUUjlwc2hXSSs4V1V4cmpNSXpiOEhFZGdhUFNkWFhaenlqYkZsTGZPSloKYjFvZE11bGRweHExYlQ1UEV3MFNqcGg3KzVpYnJHUUZhenVjZXptMmFRdTh4Y25FUEQyOTNwZWFLVCtnQ3lLUQpiZFM5Q0FMZUlkVktPVlJ0K1JIZnR3Q0NLUTJHTHZiWnZsWWdLcUp0OFFLQmdRREh4cEo2VG5tZ2trSVdKUmI3CitCTWQ5aE1TdVNob3NCM3BHbUlwY2JhSURONDZ6US9MOWhtRi9EWGtVYm53SXR2UGovdUJSS1QwTzRIeDZDQW4KdFczelZJZExobWdZRTJRMzVMeDdkYXVna3FUSldtK2NmRm52UDZvVWc2bTUwUVdYQ0cvdUw3QjVZcVk3cVd1SApXbkVNdzFhWlZudkVFL3NHUWNRVERwNVVld0tCZ1FDN0p5Y3J0RExnc2Mxemoyc3MvenlBVFdZM3NwUmZ6RG0wCjhOc05kTDdhV3R2bm1DV3ExalhOa3Rrd01ZdFFVUGhOYUhtR0VsLzA1ZUdUdUJlVW1DV3JsYUVaNm9qbE5UL2IKRlYxT3UyUGZYN3E0c0drRmNTb2M4SncvbE0zY0RuQWt4bU12Y0VCdk44a0pVdVZJOFc3L0xyQjBkQmlCcHNTMwptYXRmcVZsYU9RS0JnUUNkMEJ5SUo1UG5KNEt6TWF0OWNsUFB1RU1LNkYrbWkzR2xZZVVuYmgvT1M3UUY2VlhRClBtR2RPVVp0VGE0L3A1blMxcC9NVnlpamtwcXRPVHlsZ2FvUXJiYVBEK2NORmN4Mlp1Z0o4ME9YL2gvVXUrOHQKUkFKYmdBUmdYajNtZnRzV20yQ29YTjNnbGZCUmN4MXhlQjJVQW45WGREMGpBTkdzK0tqbWtRYThId0tCZ1FDSwo1ejlTVjVjZlg3Zk4yaGRBdVZzdEdzVVA5N0haL0Jpa2E5TVpCSm9XTkROY2kzY0JlYVZMSTMraEhsUjQwdS9ICmZCQWQ2d3RmRnpNNlVQcm5aWmtuNVpGQlMrbzR2REhkcDlpdDg3VG5lQVI4eVNuWlNTbHBlMGRzaFVQWTNMcHQKQVBWaW94eWZyemE5ZmRJQk5uZ2NXNG5KbE5VUGZUZ3AwSnI2RUJYcU9RS0JnQXdVaURrUTJsMzlmNVVmMWRzYwp6cWpWVGY1SmJyM0ZtcTlUTFpiZTk0bHJNYndORHh4UXB3NjVUTVFhRnVDMmlvUEZ4L2RHNHBRRk9DZEtiSXUvCmdaVlpTVUZWQzV6bmJWdlhYOEtuMCtjdUgyU2VjNG1BeHlpR09ieVpiTjVTYk9ITy92bW5IeGZkR0FUVGNUclUKeTRyQ25KYjRVUlArM0g3MEtQalZxenFpCi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
     "SESSIONSTORAGE": {},
     "SHOW_CONFIGURATION_HINTS": true,
     "SHOW_MAINTENANCE_MODE": true,
@@ -1061,6 +1063,11 @@
                 ],
                 "writeValue": {
                     "properties": {
+                        "customerData": {
+                            "default": "",
+                            "description": "Stored in the CUSTOMERDATA field of every added symbol.",
+                            "type": "string"
+                        },
                         "domain": {
                             "type": "string"
                         },
@@ -1353,132 +1360,82 @@
             "MAPPING": "Diagnostics",
             "OPTIONS": {},
             "SCHEMA": {
-                "additionalProperties": false,
-                "function": true,
-                "properties": {
-                    "ACCEPTEDSOCKETS": {
-                        "type": "integer"
-                    },
-                    "ACTIVESESSIONS": {
-                        "link": "Sessions",
-                        "type": "integer"
-                    },
-                    "ACTIVESOCKETS": {
-                        "type": "integer"
-                    },
-                    "ARCHITECTURE": {
-                        "type": "string"
-                    },
-                    "DISCOVERY_RUNNING": {
-                        "type": "boolean",
-                        "visibility": "HideInEngineering"
-                    },
-                    "DOTNETCLASSICVERSIONS": {
-                        "items": {
-                            "type": "string"
-                        },
-                        "type": "array"
-                    },
-                    "DOTNETCOREVERSIONS": {
-                        "items": {
-                            "type": "string"
-                        },
-                        "type": "array"
-                    },
-                    "DOTNETVERSIONS": {
-                        "items": {
-                            "type": "string"
-                        },
-                        "type": "array"
-                    },
-                    "LICENSE": {
-                        "properties": {
-                            "CLIENTS": {
-                                "propertyOrder": 2,
-                                "type": "integer"
-                            },
-                            "EXTENSIONS": {
-                                "propertyOrder": 6,
-                                "type": "boolean"
-                            },
-                            "SERVERS": {
-                                "propertyOrder": 1,
-                                "type": "integer"
-                            },
-                            "STATE": {
-                                "default": "Unregistered",
-                                "enum": [
-                                    "Error",
-                                    "Unregistered",
-                                    "Engineering",
-                                    "Demo",
-                                    "Pending",
-                                    "OK"
-                                ],
-                                "propertyOrder": 7,
-                                "type": "string"
-                            },
-                            "TARGETS": {
-                                "propertyOrder": 4,
-                                "type": "integer"
-                            },
-                            "USEDCLIENTS": {
-                                "propertyOrder": 3,
-                                "type": "integer"
-                            },
-                            "USEDTARGETS": {
-                                "propertyOrder": 5,
-                                "type": "integer"
+                "anyOf": [
+                    {
+                        "allOf": [
+                            {
+                                "$ref": "tchmi:server#/definitions/diagnostics"
                             }
-                        },
-                        "type": "object"
+                        ],
+                        "function": true,
+                        "versions": [
+                            1.0
+                        ]
                     },
-                    "MEMORYUSAGE": {
-                        "type": "number",
-                        "unit": "megabyte"
-                    },
-                    "REMOTESERVERS": {
-                        "additionalProperties": {
-                            "properties": {
-                                "REMOTE_ERROR": {
-                                    "$ref": "tchmi:general#/definitions/errorDetails"
-                                },
-                                "REMOTE_STATUS": {
-                                    "enum": [
-                                        "Disconnected",
-                                        "Connected",
-                                        "Error",
-                                        "Disabled"
-                                    ],
-                                    "propertyOrder": 1,
-                                    "type": "string"
-                                }
+                    {
+                        "allOf": [
+                            {
+                                "$ref": "tchmi:server#/definitions/diagnostics"
                             },
-                            "required": [
-                                "REMOTE_STATUS"
-                            ],
-                            "type": "object"
-                        },
-                        "type": "object"
-                    },
-                    "SERVERTIME": {
-                        "format": "date-time",
-                        "type": "string"
-                    },
-                    "TRAFFICIN": {
-                        "type": "number",
-                        "unit": "byte"
-                    },
-                    "TRAFFICOUT": {
-                        "type": "number",
-                        "unit": "byte"
-                    },
-                    "UPTIME": {
-                        "format": "timespan",
-                        "type": "string"
+                            {
+                                "properties": {
+                                    "DOTNETAPIVERSIONS": {
+                                        "items": {
+                                            "type": "string"
+                                        },
+                                        "type": "array"
+                                    },
+                                    "NODEINFO": {
+                                        "additionalProperties": false,
+                                        "properties": {
+                                            "APIVERSIONS": {
+                                                "items": {
+                                                    "type": "string"
+                                                },
+                                                "type": "array"
+                                            },
+                                            "MINIMUMVERSION": {
+                                                "type": "string"
+                                            },
+                                            "RUNTIMES": {
+                                                "items": {
+                                                    "type": "string"
+                                                },
+                                                "type": "array"
+                                            }
+                                        },
+                                        "type": "object"
+                                    },
+                                    "PYTHONINFO": {
+                                        "additionalProperties": false,
+                                        "properties": {
+                                            "APIVERSIONS": {
+                                                "items": {
+                                                    "type": "string"
+                                                },
+                                                "type": "array"
+                                            },
+                                            "MINIMUMVERSION": {
+                                                "type": "string"
+                                            },
+                                            "RUNTIMES": {
+                                                "items": {
+                                                    "type": "string"
+                                                },
+                                                "type": "array"
+                                            }
+                                        },
+                                        "type": "object"
+                                    }
+                                }
+                            }
+                        ],
+                        "function": true,
+                        "versions": [
+                            2.0
+                        ]
                     }
-                },
-                "type": "object"
+                ]
             },
             "USEMAPPING": true
         },
@@ -2147,9 +2104,57 @@
                             "description": "The globally unique identifier associated with the extension.",
                             "type": "string"
                         },
+                        "hideDomainOnLoginPage": {
+                            "description": "Shows if the domain should be hidden on the login page.",
+                            "type": "boolean"
+                        },
                         "licensed": {
                             "description": "Indicate the extension is license status.",
                             "type": "boolean"
+                        },
+                        "oauthConfig": {
+                            "additionalProperties": false,
+                            "description": "The OAuth provider configuration information that is associated with the extension.",
+                            "properties": {
+                                "authorizationEndpoint": {
+                                    "description": "The OAuth authorization endpoint.",
+                                    "type": "string"
+                                },
+                                "clientId": {
+                                    "description": "The application (client) ID for the OAuth provider.",
+                                    "type": "string"
+                                },
+                                "displayName": {
+                                    "description": "The display name of the OAuth provider configuration.",
+                                    "type": "string"
+                                },
+                                "domainHint": {
+                                    "description": "The domain hint for the OAuth provider.",
+                                    "type": "string"
+                                },
+                                "error": {
+                                    "$ref": "tchmi:general#/definitions/errorDetails"
+                                },
+                                "prompt": {
+                                    "description": "The prompt behavior for the OAuth provider.",
+                                    "type": "string"
+                                },
+                                "responseType": {
+                                    "description": "The response type expected from the OAuth provider.",
+                                    "type": "string"
+                                },
+                                "scope": {
+                                    "description": "The scope of access requested from the OAuth provider.",
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "displayName",
+                                "authorizationEndpoint",
+                                "clientId",
+                                "responseType"
+                            ],
+                            "type": "object"
                         },
                         "packageVersion": {
                             "description": "The version of the NuGet package that contains the extension.",
@@ -2715,7 +2720,14 @@
             "MAPPING": "Logout",
             "OPTIONS": {},
             "SCHEMA": {
-                "function": true
+                "function": true,
+                "properties": {
+                    "redirectUrl": {
+                        "description": "URL to redirect to after logout. If not specified, the user will be redirected to the login page.",
+                        "type": "string"
+                    }
+                },
+                "type": "object"
             },
             "USEMAPPING": true
         },
@@ -3446,22 +3458,27 @@
                 ],
                 "options": [
                     {
+                        "description": "2FA is enabled.",
                         "label": "2FAEnabled",
                         "value": 0
                     },
                     {
+                        "description": "2FA can be enabled.",
                         "label": "2FACanBeEnabled",
                         "value": 1
                     },
                     {
+                        "description": "2FA cannot be enabled.",
                         "label": "2FACannotBeEnabled",
                         "value": 2
                     },
                     {
+                        "description": "2FA may be disabled.",
                         "label": "2FACanBeDisabled",
                         "value": 3
                     },
                     {
+                        "description": "2FA is enabled but not asked for",
                         "label": "2FANotRequired",
                         "value": 4
                     }
@@ -3866,9 +3883,9 @@
     "VIDEOSEGMENTSIZE": 1048576,
     "VIRTUALDIRECTORIES": {
         "/": "..\\..\\TcHmiCncControls\\",
-        "/Beckhoff.TwinCAT.HMI.Controls": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Controls.14.7.1\\runtimes\\native1.12-tchmi",
-        "/Beckhoff.TwinCAT.HMI.Framework": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Framework.14.5.1\\runtimes\\native1.12-tchmi",
-        "/Beckhoff.TwinCAT.HMI.Functions": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Functions.14.5.1\\runtimes\\native1.12-tchmi",
+        "/Beckhoff.TwinCAT.HMI.Controls": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Controls.14.11.27\\runtimes\\native1.12-tchmi",
+        "/Beckhoff.TwinCAT.HMI.Framework": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Framework.14.9.48\\runtimes\\native1.12-tchmi",
+        "/Beckhoff.TwinCAT.HMI.Functions": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Functions.14.9.4\\runtimes\\native1.12-tchmi",
         "/TcHmiCncControls": "..\\..\\TcHmiCncControls",
         "/bin": "..\\..\\CncView_Test\\bin\\",
         "/bin/Debug": "..\\..\\TcHmiCncControls\\bin\\Debug\\"

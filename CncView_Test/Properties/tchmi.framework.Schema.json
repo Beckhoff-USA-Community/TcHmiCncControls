@@ -1381,6 +1381,24 @@
           "defaultValueInternal": null
         },
         {
+          "name": "gridAutoColumns",
+          "category": "Layout",
+          "displayName": "Grid Auto Columns",
+          "displayPriority": 15,
+          "description": "Defines the size of columns which are created implicitly, because items are placed outside of the columns defined by 'Grid Template Columns'. The value is a space separated list of column definitions which is repeated for every implicit column. \nA column definition can be a pixel value (42px), percent value (42%), 'max-content' or 'min-content' for automatic sizing based on the widest or narrowest content in the column or '1fr' for deviding the remaining free space in the grid into fractions. \nExample: '100px'",
+          "defaultValue": null,
+          "defaultValueInternal": null
+        },
+        {
+          "name": "gridAutoRows",
+          "category": "Layout",
+          "displayName": "Grid Auto Rows",
+          "displayPriority": 15,
+          "description": "Defines the size of rows which are created implicitly, because items are placed outside of the rows defined by 'Grid Template Rows'. The value is a space separated list of row definitions which is repeated for every implicit row. \nA row definition can be a pixel value (42px), percent value (42%), 'max-content' or 'min-content' for automatic sizing based on the tallest or shortest content in the row or '1fr' for deviding the remaining free space in the grid into fractions. \nExample: '100px'",
+          "defaultValue": null,
+          "defaultValueInternal": null
+        },
+        {
           "name": "gridAutoFlow",
           "category": "Layout",
           "displayName": "Grid Auto Flow",
@@ -1463,6 +1481,12 @@
         "gridTemplateRows": {
           "$ref": "tchmi:general#/definitions/String"
         },
+        "gridAutoColumns": {
+          "$ref": "tchmi:general#/definitions/String"
+        },
+        "gridAutoRows": {
+          "$ref": "tchmi:general#/definitions/String"
+        },
         "gridAutoFlow": {
           "$ref": "tchmi:framework#/definitions/TcHmi.Controls.System.TcHmiGridContainer.AutoFlow"
         },
@@ -1508,7 +1532,8 @@
       "enum": [
         "Left",
         "Center",
-        "Right"
+        "Right",
+        "Stretch"
       ],
       "default": "Left"
     },
@@ -1518,7 +1543,8 @@
       "enum": [
         "Start",
         "Center",
-        "End"
+        "End",
+        "Stretch"
       ],
       "default": "Start"
     },
@@ -1772,6 +1798,224 @@
     },
     "TcHmiRegion": {
       "$ref": "tchmi:framework#/definitions/TcHmi.Controls.System.TcHmiRegion"
+    },
+    "TcHmi.Controls.System.TcHmiRegion.ZoomMode": {
+      "title": "Zoom Mode",
+      "description": "Controls whether the user can zoom/pan the region content. 'Off' disables it. 'Auto' keeps the zoom/pan gestures always active: a tap or click still reaches the content, and a drag pans the region unless the content control under the pointer claims the drag for itself. 'Toggle' adds a toolbox button switching between region zoom/pan and content interaction.",
+      "type": "string",
+      "enum": [
+        "Off",
+        "Auto",
+        "Toggle"
+      ],
+      "default": "Off"
+    },
+    "TcHmi.Controls.System.TcHmiRegion.PanBounds": {
+      "title": "Pan Bounds",
+      "description": "Controls how far the content can be panned. 'Free' allows moving the content out of the region. 'KeepContentInFrame' keeps the content inside the region: content larger than the region always covers it completely and content smaller than the region cannot be moved beyond its edges.",
+      "type": "string",
+      "enum": [
+        "Free",
+        "KeepContentInFrame"
+      ],
+      "default": "Free"
+    },
+    "TcHmi.Controls.System.TcHmiRegion.WhenContentFits": {
+      "title": "When Content Fits",
+      "description": "Controls what happens per direction while the content is small enough to fit into the region, regardless of its current pan position. 'KeepPan' keeps panning enabled. 'LockCenter' centers the content on that axis and disables panning there.",
+      "type": "string",
+      "enum": [
+        "KeepPan",
+        "LockCenter"
+      ],
+      "default": "KeepPan"
+    },
+    "TcHmi.Controls.System.TcHmiRegion.RememberView": {
+      "title": "Remember View",
+      "description": "Controls whether the zoom level and pan offset are stored and restored after a reload or a page switch. \n'No' always starts at the configured initial zoom level and initial position. \n'ForCurrentContent' restores the view of the content that is currently loaded and discards it as soon as a different content is loaded. \n'ForEachContent' keeps a view per content, so returning to a content restores the view it was left with.",
+      "type": "string",
+      "enum": [
+        "No",
+        "ForCurrentContent",
+        "ForEachContent"
+      ],
+      "default": "No"
+    },
+    "TcHmi.Controls.System.TcHmiRegion.PreviewVisibility": {
+      "title": "Preview Visibility",
+      "description": "Controls when the minimap preview of the region is shown. 'WhenContentOverflows' shows it whenever the content does not fully fit the region (including while zoomed in).",
+      "type": "string",
+      "enum": [
+        "Always",
+        "Never",
+        "OnlyWhenZoomedIn",
+        "WhenContentOverflows"
+      ],
+      "default": "OnlyWhenZoomedIn"
+    },
+    "TcHmi.Controls.System.TcHmiRegion.PreviewSnapshot": {
+      "title": "Preview Snapshot",
+      "description": "Controls whether the minimap preview renders a static content snapshot. 'No' shows only the visible section. 'Initial' creates the snapshot once after the configured snapshot time. 'Interval' additionally refreshes it at that rate and can have a performance impact.",
+      "type": "string",
+      "enum": [
+        "No",
+        "Initial",
+        "Interval"
+      ],
+      "default": "No"
+    },
+    "TcHmi.Controls.System.TcHmiRegion.ZoomAndPan": {
+      "title": "Zoom and Pan",
+      "description": "Configuration of the zoom feature of the region.",
+      "type": "object",
+      "propertiesMeta": [
+        {
+          "name": "mode",
+          "displayName": "Mode",
+          "displayPriority": 5,
+          "description": "Controls whether the content can be zoomed/panned: 'Off', 'Auto' or 'Toggle'. 'Off' disables it. 'Auto' keeps the zoom/pan gestures always active: a tap or click still reaches the content, and a drag pans the region unless the content control under the pointer claims the drag for itself (e.g. an editable slider). 'Toggle' adds a toolbox button switching between region zoom/pan and content interaction.",
+          "defaultValue": null,
+          "defaultValueInternal": "Off"
+        },
+        {
+          "name": "minZoomLevel",
+          "displayName": "Min Zoom Level",
+          "displayPriority": 10,
+          "description": "Minimum zoom level in percent the content can be zoomed to. Absolute like in the browser: 100 is the unzoomed size, 10 is a tenth of it. Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": 100
+        },
+        {
+          "name": "maxZoomLevel",
+          "displayName": "Max Zoom Level",
+          "displayPriority": 11,
+          "description": "Maximum zoom level in percent the content can be zoomed to. Absolute like in the browser: 100 is the unzoomed size, 1000 is ten times of it. Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": 1000
+        },
+        {
+          "name": "initialZoomLevel",
+          "displayName": "Initial Zoom Level",
+          "displayPriority": 15,
+          "description": "Initial zoom level in percent the content starts at. Absolute like in the browser: 100 is the unzoomed size. Clamped to the configured min/max zoom range. Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": 100
+        },
+        {
+          "name": "initialPositionX",
+          "displayName": "Initial Position X",
+          "displayPriority": 20,
+          "description": "Initial horizontal pan offset in pixels the content starts at. Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": 0
+        },
+        {
+          "name": "initialPositionY",
+          "displayName": "Initial Position Y",
+          "displayPriority": 21,
+          "description": "Initial vertical pan offset in pixels the content starts at. Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": 0
+        },
+        {
+          "name": "panBounds",
+          "displayName": "Pan Bounds",
+          "displayPriority": 22,
+          "description": "Controls how far the content can be panned: 'Free' allows moving the content out of the region, 'KeepContentInFrame' keeps it inside (content larger than the region always covers it completely, content smaller than the region cannot be moved beyond its edges). Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": "Free"
+        },
+        {
+          "name": "whenContentFits",
+          "displayName": "When Content Fits",
+          "displayPriority": 23,
+          "description": "Controls what happens per direction while the content is small enough to fit into the region, regardless of its current pan position: 'KeepPan' keeps panning enabled, 'LockCenter' centers the content on that axis and disables panning there. Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": "KeepPan"
+        },
+        {
+          "name": "showZoomButtons",
+          "displayName": "Show Zoom Buttons",
+          "displayPriority": 25,
+          "description": "If set to 'true', the zoom in (+) and zoom out (-) buttons are shown. Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": true
+        },
+        {
+          "name": "rememberView",
+          "displayName": "Remember View",
+          "displayPriority": 26,
+          "description": "Controls whether the zoom level and pan offset are stored and restored after a reload or a page switch. \n'No' always starts at the configured initial zoom level and initial position. \n'ForCurrentContent' restores the view of the content that is currently loaded and discards it as soon as a different content is loaded. \n'ForEachContent' keeps a view per content, so returning to a content restores the view it was left with. Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": "No"
+        },
+        {
+          "name": "previewVisibility",
+          "displayName": "Preview Visibility",
+          "displayPriority": 30,
+          "description": "Controls when the minimap preview is shown: 'Always', 'Never', 'OnlyWhenZoomedIn' or 'WhenContentOverflows' (whenever the content does not fully fit the region, including while zoomed in). Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": "OnlyWhenZoomedIn"
+        },
+        {
+          "name": "previewSnapshot",
+          "displayName": "Preview Snapshot",
+          "displayPriority": 31,
+          "description": "Controls whether the minimap preview renders a static content snapshot: 'No' shows only the visible section, 'Initial' creates the snapshot once after the configured snapshot time and 'Interval' additionally refreshes it at that rate and can have a performance impact. Only applied while zooming is active.",
+          "defaultValue": null,
+          "defaultValueInternal": "No"
+        },
+        {
+          "name": "snapshotTime",
+          "displayName": "Snapshot Time",
+          "displayPriority": 32,
+          "description": "Time in milliseconds after which the static content snapshot is created. With Preview Snapshot set to 'Interval' the snapshot is additionally refreshed at this rate. Only applied when Preview Snapshot is 'Initial' or 'Interval'.",
+          "defaultValue": null,
+          "defaultValueInternal": 5000
+        }
+      ],
+      "properties": {
+        "mode": {
+          "$ref": "tchmi:framework#/definitions/TcHmi.Controls.System.TcHmiRegion.ZoomMode"
+        },
+        "minZoomLevel": {
+          "$ref": "tchmi:general#/definitions/Number"
+        },
+        "maxZoomLevel": {
+          "$ref": "tchmi:general#/definitions/Number"
+        },
+        "initialZoomLevel": {
+          "$ref": "tchmi:general#/definitions/Number"
+        },
+        "initialPositionX": {
+          "$ref": "tchmi:general#/definitions/Number"
+        },
+        "initialPositionY": {
+          "$ref": "tchmi:general#/definitions/Number"
+        },
+        "panBounds": {
+          "$ref": "tchmi:framework#/definitions/TcHmi.Controls.System.TcHmiRegion.PanBounds"
+        },
+        "whenContentFits": {
+          "$ref": "tchmi:framework#/definitions/TcHmi.Controls.System.TcHmiRegion.WhenContentFits"
+        },
+        "showZoomButtons": {
+          "$ref": "tchmi:general#/definitions/Boolean"
+        },
+        "rememberView": {
+          "$ref": "tchmi:framework#/definitions/TcHmi.Controls.System.TcHmiRegion.RememberView"
+        },
+        "previewVisibility": {
+          "$ref": "tchmi:framework#/definitions/TcHmi.Controls.System.TcHmiRegion.PreviewVisibility"
+        },
+        "previewSnapshot": {
+          "$ref": "tchmi:framework#/definitions/TcHmi.Controls.System.TcHmiRegion.PreviewSnapshot"
+        },
+        "snapshotTime": {
+          "$ref": "tchmi:general#/definitions/Number"
+        }
+      },
+      "additionalProperties": false
     },
     "TcHmi.Controls.System.TcHmiUserControlHost": {
       "$schema": "http://json-schema.org/draft-04/schema",
@@ -4939,10 +5183,14 @@
     "TcHmiDatePicker": {
       "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.TcHmiDatePicker"
     },
-    "TcHmi.Controls.Beckhoff.TcHmiDatePicker.DateValue": {
-      "title": "Date",
-      "type": "string",
-      "pattern": "^\\d{4}-(?:0\\d|1[0-2])-(?:[0-2]\\d|3[01])$"
+    "TcHmi.Controls.Beckhoff.TcHmiDateRangePicker": {
+      "type": "object",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkControlType": "TcHmiDateRangePicker",
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff"
+    },
+    "TcHmiDateRangePicker": {
+      "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.TcHmiDateRangePicker"
     },
     "TcHmi.Controls.Beckhoff.TcHmiDateTimePicker": {
       "type": "object",
@@ -4961,6 +5209,15 @@
         "UTC"
       ],
       "default": "UserConfig"
+    },
+    "TcHmi.Controls.Beckhoff.TcHmiDateTimeRangePicker": {
+      "type": "object",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkControlType": "TcHmiDateTimeRangePicker",
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff"
+    },
+    "TcHmiDateTimeRangePicker": {
+      "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.TcHmiDateTimeRangePicker"
     },
     "TcHmi.Controls.Beckhoff.TcHmiEllipse": {
       "type": "object",
@@ -5427,6 +5684,70 @@
         "MarqueeLeftToRight",
         "MarqueeRightToLeft"
       ]
+    },
+    "TcHmi.Controls.Beckhoff.TcHmiEventLine.VerticalEventRotation": {
+      "title": "VerticalEventRotation",
+      "type": "object",
+      "propertiesMeta": [
+        {
+          "name": "enabled",
+          "displayName": "Enabled",
+          "category": "General",
+          "displayPriority": 5,
+          "description": "Enables the vertical event rotation. When disabled only a single event is shown and no rotation takes place.",
+          "defaultValue": true,
+          "defaultValueInternal": true
+        },
+        {
+          "name": "displayTime",
+          "displayName": "Display Time",
+          "category": "General",
+          "displayPriority": 10,
+          "description": "Time in milliseconds an event stays visible before switching to the next event. Runs independently of the horizontal text overflow (marquee).",
+          "defaultValue": 3000,
+          "defaultValueInternal": 3000
+        },
+        {
+          "name": "eventCount",
+          "displayName": "Event Count",
+          "category": "General",
+          "displayPriority": 20,
+          "description": "Number of events shown in the rotating list.",
+          "defaultValue": 5,
+          "defaultValueInternal": 1
+        },
+        {
+          "name": "rotationTime",
+          "displayName": "Rotation Time",
+          "category": "General",
+          "displayPriority": 30,
+          "description": "Duration in milliseconds of the switch animation from one event to the next (how fast the vertical rotation moves). Set to 0 to switch instantly without any animation (useful on slow systems).",
+          "defaultValue": 500,
+          "defaultValueInternal": 500
+        }
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "rotationTime": {
+          "type": "number",
+          "minimum": 0
+        },
+        "eventCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "displayTime": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "eventCount",
+        "displayTime"
+      ],
+      "additionalProperties": false
     },
     "TcHmi.Controls.Beckhoff.TcHmiFileExplorer": {
       "type": "object",
@@ -6427,6 +6748,65 @@
         "ZoomXY"
       ],
       "default": "PanX"
+    },
+    "TcHmi.Controls.Beckhoff.TcHmiLineChart.ChartStackedAxesPosition": {
+      "title": "ChartStackedAxesPosition",
+      "type": "string",
+      "enum": [
+        "Left",
+        "Right"
+      ],
+      "default": "Left"
+    },
+    "TcHmi.Controls.Beckhoff.TcHmiLineChart.ChartStackedAxes": {
+      "$schema": "http://json-schema.org/draft-04/schema",
+      "title": "ChartStackedAxes",
+      "type": "object",
+      "description": "Configures stacked axes: each Y-axis is drawn in its own vertically stacked chart sharing a common X-axis.",
+      "propertiesMeta": [
+        {
+          "name": "enabled",
+          "category": "General",
+          "displayName": "Enabled",
+          "displayPriority": 10,
+          "description": "If true, each Y-axis is drawn in its own vertically stacked chart sharing a common X-axis.",
+          "defaultValue": null,
+          "defaultValueInternal": false
+        },
+        {
+          "name": "axesPosition",
+          "category": "General",
+          "displayName": "Axes Position",
+          "displayPriority": 10,
+          "description": "The side (Left or Right) all Y-axes are placed on while stacked axes are enabled.",
+          "defaultValue": null,
+          "defaultValueInternal": "Left"
+        },
+        {
+          "name": "showEmptyCharts",
+          "category": "General",
+          "displayName": "Show Empty Charts",
+          "displayPriority": 10,
+          "description": "If true, a stacked chart is drawn even when its Y-axis currently has no active data; if false, charts without active data are omitted.",
+          "defaultValue": null,
+          "defaultValueInternal": false
+        }
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "axesPosition": {
+          "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.TcHmiLineChart.ChartStackedAxesPosition"
+        },
+        "showEmptyCharts": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "enabled"
+      ]
     },
     "TcHmi.Controls.Beckhoff.TcHmiLineChart.ChartLineGraphDataDefinitionList": {
       "title": "ChartLineGraphDataDefinitionList",
@@ -8007,6 +8387,16 @@
     "TcHmiPasswordInput": {
       "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.TcHmiPasswordInput"
     },
+    "TcHmi.Controls.Beckhoff.TcHmiPasswordInput.PasswordRevealMode": {
+      "title": "PasswordRevealMode",
+      "type": "string",
+      "enum": [
+        "Off",
+        "PressAndHold",
+        "Toggle"
+      ],
+      "default": "Off"
+    },
     "TcHmi.Controls.Beckhoff.TcHmiPermissionManagement": {
       "$schema": "http://json-schema.org/draft-04/schema",
       "type": "object",
@@ -8016,6 +8406,15 @@
     },
     "TcHmiPermissionManagement": {
       "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.TcHmiPermissionManagement"
+    },
+    "TcHmi.Controls.Beckhoff.TcHmiPermissionManagement.ResourceType": {
+      "title": "ResourceType",
+      "type": "string",
+      "enum": [
+        "Symbols",
+        "Files"
+      ],
+      "default": "Symbols"
     },
     "FillMode": {
       "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.TcHmiPolygon.FillMode"
@@ -10420,6 +10819,65 @@
       ],
       "default": "ZoomX"
     },
+    "TcHmi.Controls.Beckhoff.TcHmiTrendLineChart.ChartStackedAxesPosition": {
+      "title": "ChartStackedAxesPosition",
+      "type": "string",
+      "enum": [
+        "Left",
+        "Right"
+      ],
+      "default": "Left"
+    },
+    "TcHmi.Controls.Beckhoff.TcHmiTrendLineChart.ChartStackedAxes": {
+      "$schema": "http://json-schema.org/draft-04/schema",
+      "title": "ChartStackedAxes",
+      "type": "object",
+      "description": "Configures stacked axes: each Y-axis is drawn in its own vertically stacked chart sharing a common X-axis.",
+      "propertiesMeta": [
+        {
+          "name": "enabled",
+          "category": "General",
+          "displayName": "Enabled",
+          "displayPriority": 10,
+          "description": "If true, each Y-axis is drawn in its own vertically stacked chart sharing a common X-axis.",
+          "defaultValue": null,
+          "defaultValueInternal": false
+        },
+        {
+          "name": "axesPosition",
+          "category": "General",
+          "displayName": "Axes Position",
+          "displayPriority": 10,
+          "description": "The side (Left or Right) all Y-axes are placed on while stacked axes are enabled.",
+          "defaultValue": null,
+          "defaultValueInternal": "Left"
+        },
+        {
+          "name": "showEmptyCharts",
+          "category": "General",
+          "displayName": "Show Empty Charts",
+          "displayPriority": 10,
+          "description": "If true, a stacked chart is drawn even when its Y-axis currently has no active data; if false, charts without active data are omitted.",
+          "defaultValue": null,
+          "defaultValueInternal": false
+        }
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "axesPosition": {
+          "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.TcHmiTrendLineChart.ChartStackedAxesPosition"
+        },
+        "showEmptyCharts": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "enabled"
+      ]
+    },
     "TcHmi.Controls.Beckhoff.TcHmiTrendLineChart.ChartStart": {
       "title": "ChartStart",
       "anyOf": [
@@ -10710,7 +11168,7 @@
           "category": "General",
           "displayName": "Decimal Places",
           "displayPriority": 10,
-          "description": "Describes whether the decimal places of the axis labeling.",
+          "description": "Describes how many decimal places are shown.",
           "defaultValue": null,
           "defaultValueInternal": 2
         },
@@ -10746,7 +11204,7 @@
           "category": "General",
           "displayName": "Axis Name",
           "displayPriority": 10,
-          "description": "Describes whether the axis name.",
+          "description": "Describes the axis name.",
           "defaultValue": null,
           "defaultValueInternal": "y axis 1"
         },

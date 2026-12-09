@@ -12,16 +12,16 @@
     ],
     "paths": {
       "Beckhoff.TwinCAT.HMI.Framework/*": [
-        "./../Packages/Beckhoff.TwinCAT.HMI.Framework.14.5.1/runtimes/native1.12-tchmi/*"
+        "./../Packages/Beckhoff.TwinCAT.HMI.Framework.14.9.48/runtimes/native1.12-tchmi/*"
       ],
       "Beckhoff.TwinCAT.HMI.Framework": [
-        "./../Packages/Beckhoff.TwinCAT.HMI.Framework.14.5.1/runtimes/native1.12-tchmi/index.esm.d.ts"
+        "./../Packages/Beckhoff.TwinCAT.HMI.Framework.14.9.48/runtimes/native1.12-tchmi/index.esm.d.ts"
       ],
       "Beckhoff.TwinCAT.HMI.Controls/*": [
-        "./../Packages/Beckhoff.TwinCAT.HMI.Controls.14.7.1/runtimes/native1.12-tchmi/*"
+        "./../Packages/Beckhoff.TwinCAT.HMI.Controls.14.11.27/runtimes/native1.12-tchmi/*"
       ],
       "Beckhoff.TwinCAT.HMI.Controls": [
-        "./../Packages/Beckhoff.TwinCAT.HMI.Controls.14.7.1/runtimes/native1.12-tchmi/index.esm.d.ts"
+        "./../Packages/Beckhoff.TwinCAT.HMI.Controls.14.11.27/runtimes/native1.12-tchmi/index.esm.d.ts"
       ]
     },
     "types": [],
@@ -39,6 +39,6 @@
     "bin/"
   ],
   "include": [
-    "../Packages/Beckhoff.TwinCAT.HMI.Framework.14.5.1/runtimes/native1.12-tchmi/TcHmi.d.ts"
+    "../Packages/Beckhoff.TwinCAT.HMI.Framework.14.9.48/runtimes/native1.12-tchmi/TcHmi.d.ts"
   ]
 }

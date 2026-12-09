@@ -1,5 +1,5 @@
 // Keep these lines for a best effort IntelliSense of Visual Studio 2017 and higher.
-/// <reference path="./../../Packages/Beckhoff.TwinCAT.HMI.Framework.12.760.59/runtimes/native1.12-tchmi/TcHmi.d.ts" />
+/// <reference path="./../../Packages/Beckhoff.TwinCAT.HMI.Framework.14.9.48/runtimes/native1.12-tchmi/TcHmi.d.ts" />
 
 /*
  * Generated 5/13/2024 4:06:42 PM
@@ -588,27 +588,10 @@ var TcHmi;
                         } else {
                             m = BABYLON.MeshBuilder.CreateCylinder("tool", { diameter: 0.1, height: 0.5 });
                         }
-
-                        const dynamics = this.__toolingDynamics;
-                        this.__translateMesh(
-                            m,
-                            {
-                                position: {
-                                    x: config.positionOffset.x + dynamics.position.x,
-                                    y: config.positionOffset.y + dynamics.position.y,
-                                    z: config.positionOffset.z + dynamics.position.z
-                                },
-                                rotation: {
-                                    x: config.rotationOffset.x + dynamics.rotation.x,
-                                    y: config.rotationOffset.y + dynamics.rotation.y,
-                                    z: config.rotationOffset.z + dynamics.rotation.z
-                                },
-                                scaling: config.scaling
-                            }
-                        );
                     }
 
                     this.__loadingTool = false;
+                    this.__updateToolingDynamics(this.__toolingDynamics);
                 }
 
                 __translateMesh(mesh, translation) {
@@ -705,9 +688,13 @@ var TcHmi;
                         camera.lockedTarget = null;
                         camera.restoreState();
                     }
+
+                    this.__updateToolingDynamics(this.__toolingDynamics);
                 }
 
                 __updateToolingDynamics(dynamics) {
+                    if (!dynamics.position || !dynamics.rotation)
+                        return;
 
                     this.__toolingDynamics = dynamics;
 
@@ -730,7 +717,8 @@ var TcHmi;
                                 x: this.__toolingConfig.rotationOffset.x + dynamics.rotation.x,
                                 y: this.__toolingConfig.rotationOffset.y + dynamics.rotation.y,
                                 z: this.__toolingConfig.rotationOffset.z + dynamics.rotation.z
-                            }
+                            },
+                            scaling: this.__toolingConfig.scaling
                         }
                     );
 

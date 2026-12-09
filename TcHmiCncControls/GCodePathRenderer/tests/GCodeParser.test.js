@@ -1,5 +1,5 @@
 // Keep these lines for a best effort IntelliSense of Visual Studio 2017 and higher.
-/// <reference path="./../../../Packages/Beckhoff.TwinCAT.HMI.Framework.12.760.59/runtimes/native1.12-tchmi/TcHmi.d.ts" />
+/// <reference path="./../../../Packages/Beckhoff.TwinCAT.HMI.Framework.14.9.48/runtimes/native1.12-tchmi/TcHmi.d.ts" />
 
 const GCodeParser = require('../Modules/GCodeParser');
 const parser = new GCodeParser();
